@@ -6,7 +6,7 @@ BASE = "https://xuexi.bzfeicui.com/weike/"
 CHECKS = [
     ("assets/app.js", ["makeSignLoader", "PAGE_T", "reportPageTiming", "foldv2", "start-timing"]),
     ("assets/lock.js", ["name === 'gate.json'", "tiny ? name"]),
-    ("sw.js", ["course-shell-v6", "|enc)"]),
+    ("sw.js", ["course-shell-v8", "|enc)"]),
     ("index.html", ["foldTip", "hls.light.min.js", "fold-tip"]),
     ("assets/style.css", [".fold-tip"]),
 ]
